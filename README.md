@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0EA5E9,50:6366F1,100:7C3AED&height=230&section=header&text=Mir%20Ahmed%20Malik&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" alt="Mir Ahmed Malik" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0EA5E9,50:6366F1,100:7C3AED&height=240&section=header&text=Mir%20Ahmed%20Malik&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Engineer&descSize=20&descAlignY=60&animation=twinkling" alt="Mir Ahmed Malik" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=700&lines=Final-Year+BS+AI+Student+%40+FAST-NUCES+Karachi;I+build+secure%2C+tested+products+end+to+end;Multi-Agent+AI+%7C+Fine-Tuned+LLMs+%7C+Computer+Vision;React+%7C+Node.js+%7C+FastAPI+%7C+PyTorch" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Final-Year+BS+AI+Student+%40+FAST-NUCES+Karachi;I+build+secure%2C+tested+products+end+to+end;Multi-Agent+AI+%7C+Fine-Tuned+LLMs+%7C+Computer+Vision;React+%7C+Node.js+%7C+FastAPI+%7C+PyTorch;Open+to+internships+and+junior+roles" alt="typing" />
 </p>
 
 <p align="center">
@@ -59,6 +59,16 @@ I build **secure, tested products from start to finish**: web apps with React, N
   <tr>
     <td><b>DevOps</b></td>
     <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,linux" /></td>
+  </tr>
+  <tr>
+    <td><b>Security</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+      <img src="https://img.shields.io/badge/bcrypt-3B82F6?style=flat-square" />
+      <img src="https://img.shields.io/badge/RBAC-7C3AED?style=flat-square" />
+      <img src="https://img.shields.io/badge/TOTP%202FA-22C55E?style=flat-square" />
+      <img src="https://img.shields.io/badge/E2E%20Encryption-EF4444?style=flat-square" />
+    </td>
   </tr>
 </table>
 
@@ -157,26 +167,43 @@ I build **secure, tested products from start to finish**: web apps with React, N
 
 ---
 
-## 🎓 Certifications
+## 💼 Experience
 
-- **DeepLearning.AI:** Neural Networks & Deep Learning · Improving Deep Neural Networks · Structuring ML Projects · Convolutional Neural Networks
-- **Duke University:** DevOps, DataOps, MLOps · Python Essentials for MLOps
+<table>
+  <tr>
+    <td width="150" valign="top"><b>2024 - Present</b></td>
+    <td>
+      <b>Teaching Assistant</b> · FAST-NUCES, Karachi<br/>
+      Ran labs, graded work and mentored students in Programming Fundamentals, OOP, Machine Learning and DSA.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats
+## 🎓 Certifications
+
+<table>
+  <tr>
+    <td><img src="https://img.shields.io/badge/DeepLearning.AI-FF6F00?style=flat-square" /></td>
+    <td>Neural Networks & Deep Learning · Improving Deep Neural Networks · Structuring ML Projects · Convolutional Neural Networks</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Duke%20University-012169?style=flat-square" /></td>
+    <td>DevOps, DataOps, MLOps · Python Essentials for MLOps</td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MirAhmedMalik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MirAhmedMalik&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=MirAhmedMalik&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MirAhmedMalik&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MirAhmedMalik&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://ghchart.rshah.org/7C3AED/MirAhmedMalik" width="95%" alt="Contribution chart" />
 </p>
 
 ---
